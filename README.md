@@ -38,12 +38,6 @@ The analysis was developed using Python and Jupyter notebooks.
 
 Notebooks, processed datasets, and documentation will be organized to support reproducibility. Users should obtain the required original climate datasets from their respective providers and configure local data paths before running the analysis.
 
-## Data and Code Availability
-
-The final research code and eligible processed datasets will be made available through this repository and/or Zenodo.
-
-**Zenodo DOI:** To be added after publication of the research archive.
-
 ## Authors
 
 Shabista Yildiz and Mohammad Kamruzzaman
